@@ -59,6 +59,7 @@
 |---------|------|
 | Search Agents | [kohjingyu/search-agents](https://github.com/kohjingyu/search-agents) |
 | VisualTreeSearch | [PathOnAI/VisualTreeSearch-Demo](https://github.com/PathOnAI/VisualTreeSearch-Demo) |
+| ReMynd | [remyndai.com](https://remyndai.com) |
 
 
 ## 5. Computer Use Agents (CUA)
